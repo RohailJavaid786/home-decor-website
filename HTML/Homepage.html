@@ -1,0 +1,902 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  <!-- Bootstrap CSS -->
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+<link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css" rel="stylesheet">
+
+<!-- Bootstrap Icons -->
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css">
+<link rel="stylesheet" href="../CSS/media.css">
+<link rel="stylesheet" href="../CSS/style.css">
+</head>
+<body>
+
+<nav class="navbar navbar-expand-lg navbar-dark fixed-top" id="mainNavbar">
+  <div class="container">
+    <!-- Brand -->
+    <a class="navbar-brand" href="#">
+      <i class="bi bi-house-door-fill"></i> HomeStyler
+    </a>
+
+    <!-- Mobile Toggle -->
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNavbarContent">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <!-- Links -->
+    <div class="collapse navbar-collapse" id="mainNavbarContent">
+      <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+        <li class="nav-item"><a class="nav-link active" href="#home">Home</a></li>
+        <li class="nav-item"><a class="nav-link" href="#designs">Design Styles</a></li>
+        <li class="nav-item"><a class="nav-link" href="#featured-products">Products</a></li>
+        <li class="nav-item"><a class="nav-link" href="#designers">Designers</a></li>
+        <li class="nav-item"><a class="nav-link" href="#wishlist">Wishlist</a></li>
+        <li class="nav-item"><a class="nav-link" href="#about">About Us</a></li>
+        <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+      </ul>
+
+      <!-- Feedback Button -->
+      <a href="#contact" class="btn btn-feedback ms-3">Feedback</a>
+    </div>
+  </div>
+</nav>
+<!-- Hero Section -->
+<section class="hero-section d-flex align-items-center justify-content-center text-center" id="home">
+  <div class="hero-content">
+    <h1 class="hero-title" id="typing-text"></h1>
+    <p class="hero-subtitle">Discover premium interior designs & products for every room</p>
+    <div class="hero-buttons">
+      <a href="#products" class="btn btn-primary-custom">Explore Products</a>
+      <a href="#designs" class="btn btn-secondary-custom">View Designs</a>
+    </div>
+  </div>
+</section>
+<section id="designs" class="container py-5 fade-in-section">
+  <h2>Explore Design Styles</h2>
+  <div class="row">
+    <!-- Card 1 -->
+    <div class="col-md-4 mb-4">
+      <div class="flip-card">
+        <div class="flip-card-inner">
+          <div class="flip-card-front">
+            <img src="../Assets/Design/Living Room.jpg" alt="Living Room">
+            <div class="p-3">
+              <h5>Living Room</h5>
+              <p class="text-secondary">Modern living room with cozy lighting.</p>
+            </div>
+          </div>
+          <div class="flip-card-back">
+            <p>Premium sofa set, warm lighting, and custom shelves.</p>
+            <button>Add to Wishlist</button>
+          </div>
+        </div>
+      </div>
+    </div>
+    <!-- Card 2 -->
+    <div class="col-md-4 mb-4">
+      <div class="flip-card">
+        <div class="flip-card-inner">
+          <div class="flip-card-front">
+            <img src="../Assets/Design/Bedroom.jpg" alt="Bedroom">
+            <div class="p-3">
+              <h5>Bedroom</h5>
+              <p class="text-secondary">Elegant bedroom design for peaceful nights.</p>
+            </div>
+          </div>
+          <div class="flip-card-back">
+            <p>Soft bed, premium curtains, and ambient lighting.</p>
+            <button>Add to Wishlist</button>
+          </div>
+        </div>
+      </div>
+    </div>
+    <!-- Card 3 -->
+    <div class="col-md-4 mb-4">
+      <div class="flip-card">
+        <div class="flip-card-inner">
+          <div class="flip-card-front">
+            <img src="../Assets/Design/Kitchen.jpg" alt="Kitchen">
+            <div class="p-3">
+              <h5>Kitchen</h5>
+              <p class="text-secondary">Stylish kitchen with modern appliances.</p>
+            </div>
+          </div>
+          <div class="flip-card-back">
+            <p>Modular cabinets, sleek countertops, and lighting.</p>
+            <button>Add to Wishlist</button>
+          </div>
+        </div>
+      </div>
+    </div>
+    <!-- Card 4 -->
+    <div class="col-md-4 mb-4">
+      <div class="flip-card">
+        <div class="flip-card-inner">
+          <div class="flip-card-front">
+            <img src="../Assets/Design/Bathroom.jpg" alt="Bathroom">
+            <div class="p-3">
+              <h5>Bathroom</h5>
+              <p class="text-secondary">Luxurious bathroom with modern fixtures.</p>
+            </div>
+          </div>
+          <div class="flip-card-back">
+            <p>Spacious bath area, glass shower, and vanity.</p>
+            <button>Add to Wishlist</button>
+          </div>
+        </div>
+      </div>
+    </div>
+    <!-- Card 5 -->
+    <div class="col-md-4 mb-4">
+      <div class="flip-card">
+        <div class="flip-card-inner">
+          <div class="flip-card-front">
+            <img src="../Assets/Design/Office.jpg" alt="Office">
+            <div class="p-3">
+              <h5>Office</h5>
+              <p class="text-secondary">Contemporary home office for productivity.</p>
+            </div>
+          </div>
+          <div class="flip-card-back">
+            <p>Ergonomic desk, chair, and efficient lighting.</p>
+            <button>Add to Wishlist</button>
+          </div>
+        </div>
+      </div>
+    </div>
+    <!-- Card 6 -->
+    <div class="col-md-4 mb-4">
+      <div class="flip-card">
+        <div class="flip-card-inner">
+          <div class="flip-card-front">
+            <img src="../Assets/Design/outdoor.jpg" alt="Outdoor">
+            <div class="p-3">
+              <h5>Outdoor</h5>
+              <p class="text-secondary">Beautiful outdoor seating area for gatherings.</p>
+            </div>
+          </div>
+          <div class="flip-card-back">
+            <p>Outdoor furniture, plants, and decorative lighting.</p>
+            <button>Add to Wishlist</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="text-center my-4">
+  <a href="#designs" class="btn btn-lg view-designs-btn">
+    View All Designs
+  </a>
+</div>
+</section>
+<section id="featured-products" class="container py-5 fade-in-section">
+  <h2 class="text-center mb-4">Featured Products</h2>
+
+  <div id="productCarousel" class="carousel slide" data-bs-ride="carousel">
+    <div class="carousel-inner">
+
+      <!-- Slide 1 -->
+      <div class="carousel-item active">
+        <div class="row g-4">
+          <div class="col-md-4">
+            <div class="card product-card h-100 shadow-sm">
+              <div class="wishlist-icon" data-id="1">
+    <i class="bi bi-heart"></i>
+  </div>
+              <img src="../Assets/Products/luxury sofa.jpg" class="card-img-top" alt="Sofa">
+              <div class="card-body text-center">
+                <h5 class="card-title">Luxury Sofa</h5>
+                <p class="text-secondary">Comfortable & stylish for your living room.</p>
+                <p class="fw-bold text-success">PKR 35,000</p>
+                <a href="#" class="btn btn-primary-custom">Buy Now</a>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-4">
+            <div class="card product-card h-100 shadow-sm">
+              <div class="wishlist-icon" data-id="1">
+    <i class="bi bi-heart"></i>
+  </div>
+              <img src="../Assets/Products/Dining table.jpg" class="card-img-top" alt="Dining Table">
+              <div class="card-body text-center">
+                <h5 class="card-title">Dining Table Set</h5>
+                <p class="text-secondary">Perfect for family gatherings.</p>
+                <p class="fw-bold text-success">PKR 55,000</p>
+                <a href="#" class="btn btn-primary-custom">Buy Now</a>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-4">
+            <div class="card product-card h-100 shadow-sm">
+              <div class="wishlist-icon" data-id="1">
+    <i class="bi bi-heart"></i>
+  </div>
+              <img src="../Assets/Products/queen size bed.jpg" class="card-img-top" alt="Bed">
+              <div class="card-body text-center">
+                <h5 class="card-title">Queen Size Bed</h5>
+                <p class="text-secondary">Premium wood finish with comfort.</p>
+                <p class="fw-bold text-success">PKR 65,000</p>
+                <a href="#" class="btn btn-primary-custom">Buy Now</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Slide 2 -->
+      <div class="carousel-item">
+        <div class="row g-4">
+          <div class="col-md-4">
+            <div class="card product-card h-100 shadow-sm">
+              <div class="wishlist-icon" data-id="1">
+    <i class="bi bi-heart"></i>
+  </div>
+              <img src="../Assets/Products/Bathroom set.jpg" class="card-img-top" alt="Bathroom Set">
+              <div class="card-body text-center">
+                <h5 class="card-title">Bathroom Set</h5>
+                <p class="text-secondary">Luxurious bath set with modern fixtures.</p>
+                <p class="fw-bold text-success">PKR 40,000</p>
+                <a href="#" class="btn btn-primary-custom">Buy Now</a>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-4">
+            <div class="card product-card h-100 shadow-sm">
+              <div class="wishlist-icon" data-id="1">
+    <i class="bi bi-heart"></i>
+  </div>
+              <img src="../Assets/Products/office chair.jpg" class="card-img-top" alt="Office Chair">
+              <div class="card-body text-center">
+                <h5 class="card-title">Office Chair</h5>
+                <p class="text-secondary">Ergonomic design for comfort.</p>
+                <p class="fw-bold text-success">PKR 15,000</p>
+                <a href="#" class="btn btn-primary-custom">Buy Now</a>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-4">
+            <div class="card product-card h-100 shadow-sm">
+              <div class="wishlist-icon" data-id="1">
+    <i class="bi bi-heart"></i>
+  </div>
+              <img src="../Assets/Products/outdoor set.jpg" class="card-img-top" alt="Outdoor Set">
+              <div class="card-body text-center">
+                <h5 class="card-title">Outdoor Set</h5>
+                <p class="text-secondary">Perfect for garden and terrace gatherings.</p>
+                <p class="fw-bold text-success">PKR 60,000</p>
+                <a href="#" class="btn btn-primary-custom">Buy Now</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- Carousel Controls -->
+    <button class="carousel-control-prev" type="button" data-bs-target="#productCarousel" data-bs-slide="prev">
+      <span class="carousel-control-prev-icon"></span>
+    </button>
+    <button class="carousel-control-next" type="button" data-bs-target="#productCarousel" data-bs-slide="next">
+      <span class="carousel-control-next-icon"></span>
+    </button>
+  </div>
+  <div class="text-center my-4">
+  <a href="#products" class="btn btn-lg view-designs-btn">
+    View All Products
+  </a>
+</div>
+</section>
+
+<section id="designers" class="container py-5 fade-in-section">
+  <h2 class="text-center mb-4">Meet Our Professional Interior Designers</h2>
+  <div class="row g-4">
+
+    <!-- Designer 1 -->
+    <div class="col-md-4">
+      <div class="designer-card text-center shadow-sm">
+        <img src="../Assets/Designers/ayesha Khan.jpg" alt="Designer" class="designer-img">
+        <h5 class="mt-3">Ayesha Khan</h5>
+        <p class="text-secondary">Modern Living Room Specialist</p>
+        <div class="designer-social">
+          <a href="#"><i class="bi bi-envelope"></i></a>
+          <a href="#"><i class="bi bi-telephone"></i></a>
+          <a href="#"><i class="bi bi-linkedin"></i></a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Designer 2 -->
+    <div class="col-md-4">
+      <div class="designer-card text-center shadow-sm">
+        <img src="../Assets/Designers/ali raza.jpg" alt="Designer" class="designer-img">
+        <h5 class="mt-3">Ali Raza</h5>
+        <p class="text-secondary">Kitchen & Dining Expert</p>
+        <div class="designer-social">
+          <a href="#"><i class="bi bi-envelope"></i></a>
+          <a href="#"><i class="bi bi-telephone"></i></a>
+          <a href="#"><i class="bi bi-linkedin"></i></a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Designer 3 -->
+    <div class="col-md-4">
+      <div class="designer-card text-center shadow-sm">
+        <img src="../Assets/Designers/sarah malik.jpg" alt="Designer" class="designer-img">
+        <h5 class="mt-3">Sara Malik</h5>
+        <p class="text-secondary">Bedroom & Luxury Spaces</p>
+        <div class="designer-social">
+          <a href="#"><i class="bi bi-envelope"></i></a>
+          <a href="#"><i class="bi bi-telephone"></i></a>
+          <a href="#"><i class="bi bi-linkedin"></i></a>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<section id="product-controls" class="container py-4">
+  <div class="row g-3 align-items-center">
+    <h2 class="text-center mb-4">Our Product</h2>
+    <div class="col-md-4">
+      <input type="text" id="searchInput" class="form-control" placeholder="Search products...">
+    </div>
+    <div class="col-md-4">
+      <select id="categoryFilter" class="form-select">
+        <option value="all">All Categories</option>
+        <option value="living-room">Living Room</option>
+        <option value="bedroom">Bedroom</option>
+        <option value="kitchen">Kitchen</option>
+        <option value="office">Office</option>
+        <option value="outdoor">Outdoor</option>
+      </select>
+    </div>
+    <div class="col-md-4">
+      <select id="sortFilter" class="form-select">
+        <option value="default">Sort By</option>
+        <option value="low-high">Price: Low to High</option>
+        <option value="high-low">Price: High to Low</option>
+        <option value="az">Name: A → Z</option>
+        <option value="za">Name: Z → A</option>
+      </select>
+    </div>
+  </div>
+</section>
+
+<!-- Products -->
+<section id="products" class="container pb-5">
+  <div class="row g-4" id="productList">
+
+    <!-- Product 1 -->
+    <div class="col-md-4 product-card" data-id="p1" data-category="living-room" data-price="35000" data-name="Luxury Sofa">
+      <div class="card h-100 position-relative">
+        <div class="wishlist-icon" title="Add to wishlist"><i class="bi bi-heart"></i></div>
+        <img src="../Assets/Products/luxury sofa.jpg" alt="Luxury Sofa">
+        <div class="card-body text-center">
+          <h5 class="card-title">Luxury Sofa</h5>
+          <p class="text-secondary">Comfortable & stylish for your living room.</p>
+          <p class="price mb-3">PKR 35,000</p>
+          <button class="btn btn-primary-custom add-to-cart"><i class="bi bi-cart-plus me-1"></i>Add to Cart</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Product 2 -->
+    <div class="col-md-4 product-card" data-id="p2" data-category="bedroom" data-price="50000" data-name="King Size Bed">
+      <div class="card h-100 position-relative">
+        <div class="wishlist-icon" title="Add to wishlist"><i class="bi bi-heart"></i></div>
+        <img src="../Assets/Products/King Size Bed.jpg" alt="King Size Bed">
+        <div class="card-body text-center">
+          <h5 class="card-title">King Size Bed</h5>
+          <p class="text-secondary">Elegant bed for peaceful nights.</p>
+          <p class="price mb-3">PKR 50,000</p>
+          <button class="btn btn-primary-custom add-to-cart"><i class="bi bi-cart-plus me-1"></i>Add to Cart</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Product 3 -->
+    <div class="col-md-4 product-card" data-id="p3" data-category="kitchen" data-price="45000" data-name="Modular Kitchen Set">
+      <div class="card h-100 position-relative">
+        <div class="wishlist-icon" title="Add to wishlist"><i class="bi bi-heart"></i></div>
+        <img src="../Assets/Products/Modular Kitchen Set.jpg" alt="Modular Kitchen Set">
+        <div class="card-body text-center">
+          <h5 class="card-title">Modular Kitchen Set</h5>
+          <p class="text-secondary">Stylish kitchen with modern appliances.</p>
+          <p class="price mb-3">PKR 45,000</p>
+          <button class="btn btn-primary-custom add-to-cart"><i class="bi bi-cart-plus me-1"></i>Add to Cart</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Product 4 -->
+    <div class="col-md-4 product-card" data-id="p4" data-category="office" data-price="30000" data-name="Office Desk">
+      <div class="card h-100 position-relative">
+        <div class="wishlist-icon" title="Add to wishlist"><i class="bi bi-heart"></i></div>
+        <img src="../Assets/Products/Office Desk.jpg" alt="Office Desk">
+        <div class="card-body text-center">
+          <h5 class="card-title">Office Desk</h5>
+          <p class="text-secondary">Contemporary home office setup.</p>
+          <p class="price mb-3">PKR 30,000</p>
+          <button class="btn btn-primary-custom add-to-cart"><i class="bi bi-cart-plus me-1"></i>Add to Cart</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Product 5 -->
+    <div class="col-md-4 product-card" data-id="p5" data-category="living-room" data-price="40000" data-name="TV Unit">
+      <div class="card h-100 position-relative">
+        <div class="wishlist-icon" title="Add to wishlist"><i class="bi bi-heart"></i></div>
+        <img src="../Assets/Products/TV Unit.jpg" alt="TV Unit">
+        <div class="card-body text-center">
+          <h5 class="card-title">TV Unit</h5>
+          <p class="text-secondary">Premium wood entertainment unit.</p>
+          <p class="price mb-3">PKR 40,000</p>
+          <button class="btn btn-primary-custom add-to-cart"><i class="bi bi-cart-plus me-1"></i>Add to Cart</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Product 6 -->
+    <div class="col-md-4 product-card" data-id="p6" data-category="bedroom" data-price="38000" data-name="Wardrobe">
+      <div class="card h-100 position-relative">
+        <div class="wishlist-icon" title="Add to wishlist"><i class="bi bi-heart"></i></div>
+        <img src="../Assets/Products/Wardrobe.jpg" alt="Wardrobe">
+        <div class="card-body text-center">
+          <h5 class="card-title">Wardrobe</h5>
+          <p class="text-secondary">Spacious wardrobe with modern design.</p>
+          <p class="price mb-3">PKR 38,000</p>
+          <button class="btn btn-primary-custom add-to-cart"><i class="bi bi-cart-plus me-1"></i>Add to Cart</button>
+        </div>
+      </div>
+    </div>
+
+  </div>
+
+  <!-- Empty state (hidden by default) -->
+  <div id="emptyState" class="empty-state mt-4 d-none">
+    <i class="bi bi-search"></i>
+    <p class="mt-2 mb-0">No products found. Try different filters or search term.</p>
+  </div>
+</section>
+
+<!-- Toast (notifications) -->
+<div class="position-fixed bottom-0 end-0 p-3" style="z-index: 1080">
+  <div id="appToast" class="toast align-items-center text-bg-dark border-0" role="alert" aria-live="assertive" aria-atomic="true">
+    <div class="d-flex">
+      <div class="toast-body" id="toastMsg">Action done</div>
+      <button type="button" class="btn-close btn-close-white me-2 m-auto" data-bs-dismiss="toast" aria-label="Close"></button>
+    </div>
+  </div>
+</div>
+<!-- ================= Reviews & Ratings ================= -->
+<section id="reviews" class="container py-5">
+  <div class="row align-items-center mb-4">
+    <div class="col-md-7">
+      <h2 class="mb-1">User Reviews & Ratings</h2>
+      <p class="text-secondary mb-0">Read what customers say & add your own review.</p>
+    </div>
+    <div class="col-md-5 mt-3 mt-md-0">
+      <select id="reviewProductSelect" class="form-select">
+        <option value="">Select a product to view reviews</option>
+      </select>
+    </div>
+  </div>
+
+  <!-- Reviews List -->
+  <div id="reviewsList" class="row g-3 mb-4"></div>
+
+  <!-- Empty state for reviews -->
+  <div id="reviewsEmpty" class="empty-state d-none">
+    <i class="bi bi-chat-text"></i>
+    <p class="mt-2 mb-0">No reviews yet. Be the first to write one!</p>
+  </div>
+
+  <!-- Add Review Card -->
+  <div class="card border-0 shadow-sm mt-4">
+    <div class="card-body">
+      <h5 class="mb-3">Add Your Review</h5>
+      <form id="reviewForm" novalidate>
+        <div class="row g-3">
+          <div class="col-md-4">
+            <label class="form-label">Your Name</label>
+            <input type="text" id="reviewerName" class="form-control" placeholder="e.g., Ali Raza" required>
+          </div>
+          <div class="col-md-4">
+            <label class="form-label">Product</label>
+            <select id="reviewProductInput" class="form-select" required>
+              <option value="">Select product</option>
+            </select>
+          </div>
+          <div class="col-md-4">
+            <label class="form-label d-block">Rating</label>
+            <div id="ratingStars" class="rating-stars" role="radiogroup" aria-label="Rating from 1 to 5">
+              <i data-val="1" class="bi bi-star" role="radio" aria-checked="false" tabindex="0"></i>
+              <i data-val="2" class="bi bi-star" role="radio" aria-checked="false" tabindex="0"></i>
+              <i data-val="3" class="bi bi-star" role="radio" aria-checked="false" tabindex="0"></i>
+              <i data-val="4" class="bi bi-star" role="radio" aria-checked="false" tabindex="0"></i>
+              <i data-val="5" class="bi bi-star" role="radio" aria-checked="false" tabindex="0"></i>
+            </div>
+            <input type="hidden" id="ratingValue" value="0">
+          </div>
+          <div class="col-12">
+            <label class="form-label">Your Review</label>
+            <textarea id="reviewText" class="form-control" rows="3" placeholder="Share details about quality, finish, delivery experience, etc." required></textarea>
+          </div>
+          <div class="col-12">
+            <button class="btn btn-primary-custom" type="submit">
+              <i class="bi bi-send me-1"></i> Submit Review
+            </button>
+          </div>
+        </div>
+      </form>
+    </div>
+  </div>
+</section>
+<!-- =============== /Reviews & Ratings ================== -->
+<section id="contact" class="contact-section py-5">
+  <div class="text-center mb-5">
+    <h2 class="mb-1 fw-bold">Get in Touch</h2>
+    <p class="text-secondary mb-0">We’d love to hear your feedback or answer any queries.</p>
+  </div>
+
+  <div class="row g-4">
+    <div class="col-md-4">
+      <div class="contact-card glass-card text-center p-4">
+        <i class="bi bi-geo-alt-fill contact-icon mb-3"></i>
+        <h5>Our Office</h5>
+        <p class="mb-0">123 HomeStyler Street, Karachi, Pakistan</p>
+      </div>
+    </div>
+    <div class="col-md-4">
+      <div class="contact-card glass-card text-center p-4">
+        <i class="bi bi-telephone-fill contact-icon mb-3"></i>
+        <h5>Call Us</h5>
+        <p class="mb-0">+92 300 1234567</p>
+      </div>
+    </div>
+    <div class="col-md-4">
+      <div class="contact-card glass-card text-center p-4">
+        <i class="bi bi-envelope-fill contact-icon mb-3"></i>
+        <h5>Email</h5>
+        <p class="mb-0">support@homestyler.com</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="glass-card mt-5 p-4">
+    <h5 class="mb-4">Send Us a Message</h5>
+    <form id="contactForm" novalidate>
+      <div class="row g-3">
+        <div class="col-md-6">
+          <label class="form-label">Your Name</label>
+          <input type="text" id="contactName" class="form-control" 
+            placeholder="Enter your name" required
+            pattern="^[A-Za-z\s]+$"
+            title="Only alphabets and spaces are allowed">
+        </div>
+        <div class="col-md-6">
+          <label class="form-label">Your Email</label>
+          <input type="email" id="contactEmail" class="form-control" placeholder="Enter your email" required>
+        </div>
+        <div class="col-12">
+          <label class="form-label">Subject</label>
+          <input type="text" id="contactSubject" class="form-control" placeholder="Subject (optional)">
+        </div>
+        <div class="col-12">
+          <label class="form-label">Message</label>
+          <textarea id="contactMessage" class="form-control" rows="4" placeholder="Write your message here..." required></textarea>
+        </div>
+        <div class="col-12 text-center">
+          <button type="submit" class="btn btn-send">
+            <i class="bi bi-send me-1"></i> Send Message
+          </button>
+        </div>
+      </div>
+    </form>
+  </div>
+
+  <div class="mt-5">
+    <iframe src="https://maps.google.com/maps?q=karachi&t=&z=13&ie=UTF8&iwloc=&output=embed" 
+      width="100%" height="300" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+  </div>
+</section>
+<!-- ======= About Us Section ======= -->
+<section id="about" class="about-section py-5">
+  <div class="container">
+    <div class="row align-items-center g-5">
+      
+      <!-- Image -->
+      <div class="col-lg-6">
+        <div class="about-img position-relative">
+          <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c" 
+               alt="About HomeStyler" class="img-fluid rounded shadow">
+          <div class="pattern-overlay"></div>
+        </div>
+      </div>
+
+      <!-- Text Content -->
+      <div class="col-lg-6">
+        <h2 class="about-title mb-3">About <span>HomeStyler</span></h2>
+        <p class="about-text">
+          At HomeStyler, we specialize in creating stylish and functional spaces tailored to your taste. 
+          From modern living rooms to luxurious bedrooms, our mission is to bring your dream interiors to life.
+        </p>
+
+        <!-- Stats Counter -->
+        <div class="row text-center my-4">
+          <div class="col-4">
+            <h3 class="stat-number" data-target="10">0</h3>
+            <p class="stat-label">Years</p>
+          </div>
+          <div class="col-4">
+            <h3 class="stat-number" data-target="500">0</h3>
+            <p class="stat-label">Projects</p>
+          </div>
+          <div class="col-4">
+            <h3 class="stat-number" data-target="15">0</h3>
+            <p class="stat-label">Awards</p>
+          </div>
+        </div>
+
+        <a href="#contact" class="btn btn-primary-custom">Contact Us</a>
+      </div>
+    </div>
+  </div>
+</section>
+<!-- ======= /About Us Section ======= -->
+<!-- ======= Team Section ======= -->
+<section id="team" class="team-section py-5">
+  <div class="container">
+    <h2 class="text-center mb-4">Meet Our <span>Team</span></h2>
+
+    <div id="teamCarousel" class="carousel slide" data-bs-ride="carousel">
+      <div class="carousel-inner">
+
+        <!-- Member 1 -->
+        <div class="carousel-item active">
+          <div class="row justify-content-center">
+            <div class="col-md-4">
+              <div class="team-flip-card shadow-sm">
+                <div class="flip-inner">
+                  <!-- Front -->
+                  <div class="flip-front text-center p-4">
+                    <img src="https://randomuser.me/api/portraits/men/32.jpg" class="rounded-circle mb-3" alt="John Doe">
+                    <h5>John Doe</h5>
+                    <p class="text-secondary">Lead Designer</p>
+                  </div>
+                  <!-- Back -->
+                  <div class="flip-back text-center p-4">
+                    <h5>About John</h5>
+                    <p>Expert in modern and classic interior designs with 10+ years of experience.</p>
+                    <div class="team-social">
+                      <a href="#"><i class="bi bi-facebook"></i></a>
+                      <a href="#"><i class="bi bi-twitter"></i></a>
+                      <a href="#"><i class="bi bi-instagram"></i></a>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Member 2 -->
+        <div class="carousel-item">
+          <div class="row justify-content-center">
+            <div class="col-md-4">
+              <div class="team-flip-card shadow-sm">
+                <div class="flip-inner">
+                  <div class="flip-front text-center p-4">
+                    <img src="https://randomuser.me/api/portraits/women/44.jpg" class="rounded-circle mb-3" alt="Jane Smith">
+                    <h5>Jane Smith</h5>
+                    <p class="text-secondary">Interior Architect</p>
+                  </div>
+                  <div class="flip-back text-center p-4">
+                    <h5>About Jane</h5>
+                    <p>Specialist in creating cozy, functional spaces tailored to client needs.</p>
+                    <div class="team-social">
+                      <a href="#"><i class="bi bi-facebook"></i></a>
+                      <a href="#"><i class="bi bi-twitter"></i></a>
+                      <a href="#"><i class="bi bi-instagram"></i></a>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Member 3 -->
+        <div class="carousel-item">
+          <div class="row justify-content-center">
+            <div class="col-md-4">
+              <div class="team-flip-card shadow-sm">
+                <div class="flip-inner">
+                  <div class="flip-front text-center p-4">
+                    <img src="https://randomuser.me/api/portraits/men/56.jpg" class="rounded-circle mb-3" alt="Michael Lee">
+                    <h5>Michael Lee</h5>
+                    <p class="text-secondary">Project Manager</p>
+                  </div>
+                  <div class="flip-back text-center p-4">
+                    <h5>About Michael</h5>
+                    <p>Ensures seamless project delivery from concept to completion.</p>
+                    <div class="team-social">
+                      <a href="#"><i class="bi bi-facebook"></i></a>
+                      <a href="#"><i class="bi bi-twitter"></i></a>
+                      <a href="#"><i class="bi bi-instagram"></i></a>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- Controls -->
+      <button class="carousel-control-prev" type="button" data-bs-target="#teamCarousel" data-bs-slide="prev">
+        <span class="carousel-control-prev-icon bg-dark rounded-circle p-2"></span>
+      </button>
+      <button class="carousel-control-next" type="button" data-bs-target="#teamCarousel" data-bs-slide="next">
+        <span class="carousel-control-next-icon bg-dark rounded-circle p-2"></span>
+      </button>
+    </div>
+  </div>
+</section>
+<!-- ======= /Team Section ======= -->
+<!-- ======= Testimonials Section ======= -->
+<section id="testimonials" class="testimonials-section py-5">
+  <div class="container">
+    <h2 class="text-center text-white mb-5">What Our Clients Say</h2>
+
+    <div id="testimonialCarousel" class="carousel slide carousel-fade" data-bs-ride="carousel" data-bs-interval="4000">
+      <div class="carousel-inner">
+
+        <!-- Testimonial 1 -->
+        <div class="carousel-item active">
+          <div class="testimonial-card text-center animate-on-scroll">
+            <img src="https://randomuser.me/api/portraits/women/44.jpg" class="rounded-circle mb-3" alt="Client 1">
+            <h5 class="mb-1">Sarah Khan</h5>
+            <p class="text-muted">Interior Designer</p>
+            <div class="stars mb-3">
+              <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i>
+              <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i>
+              <i class="bi bi-star-half"></i>
+            </div>
+            <p class="testimonial-text">
+              HomeStyler completely transformed my living space! The attention to detail and quality of products is unmatched.
+            </p>
+          </div>
+        </div>
+
+        <!-- Testimonial 2 -->
+        <div class="carousel-item">
+          <div class="testimonial-card text-center animate-on-scroll">
+            <img src="https://randomuser.me/api/portraits/men/35.jpg" class="rounded-circle mb-3" alt="Client 2">
+            <h5 class="mb-1">Ali Raza</h5>
+            <p class="text-muted">Architect</p>
+            <div class="stars mb-3">
+              <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i>
+              <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i>
+              <i class="bi bi-star-fill"></i>
+            </div>
+            <p class="testimonial-text">
+              Amazing service and beautiful designs! I highly recommend them to anyone looking to renovate their home.
+            </p>
+          </div>
+        </div>
+
+        <!-- Testimonial 3 -->
+        <div class="carousel-item">
+          <div class="testimonial-card text-center animate-on-scroll">
+            <img src="https://randomuser.me/api/portraits/women/68.jpg" class="rounded-circle mb-3" alt="Client 3">
+            <h5 class="mb-1">Hina Malik</h5>
+            <p class="text-muted">Homeowner</p>
+            <div class="stars mb-3">
+              <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i>
+              <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i>
+              <i class="bi bi-star"></i>
+            </div>
+            <p class="testimonial-text">
+              Professional team with creative ideas. My kitchen makeover was beyond my expectations!
+            </p>
+          </div>
+        </div>
+
+      </div>
+      <!-- Controls -->
+      <button class="carousel-control-prev" type="button" data-bs-target="#testimonialCarousel" data-bs-slide="prev">
+        <span class="carousel-control-prev-icon"></span>
+      </button>
+      <button class="carousel-control-next" type="button" data-bs-target="#testimonialCarousel" data-bs-slide="next">
+        <span class="carousel-control-next-icon"></span>
+      </button>
+    </div>
+  </div>
+</section>
+<!-- ======= Footer ======= -->
+<footer class="footer-section text-white pt-5">
+  <div class="container">
+    <div class="row g-4">
+
+      <!-- Brand & About -->
+      <div class="col-lg-4 col-md-6">
+        <h4 class="footer-brand">HomeStyler</h4>
+        <p>Transform your home with our unique designs, premium products, and professional expertise.</p>
+        <div class="social-icons mt-3">
+          <a href="#"><i class="bi bi-facebook"></i></a>
+          <a href="#"><i class="bi bi-instagram"></i></a>
+          <a href="#"><i class="bi bi-twitter"></i></a>
+          <a href="#"><i class="bi bi-linkedin"></i></a>
+        </div>
+      </div>
+
+      <!-- Quick Links -->
+      <div class="col-lg-2 col-md-6">
+        <h5>Quick Links</h5>
+        <ul class="footer-links">
+          <li><a href="#home">Home</a></li>
+          <li><a href="#designs">Designs</a></li>
+          <li><a href="#products">Products</a></li>
+          <li><a href="#team">Team</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </div>
+
+      <!-- Support -->
+      <div class="col-lg-2 col-md-6">
+        <h5>Support</h5>
+        <ul class="footer-links">
+          <li><a href="#">FAQ</a></li>
+          <li><a href="#">Shipping</a></li>
+          <li><a href="#">Returns</a></li>
+          <li><a href="#">Privacy Policy</a></li>
+          <li><a href="#">Terms & Conditions</a></li>
+        </ul>
+      </div>
+
+      <!-- Newsletter -->
+<!-- Newsletter -->
+<div class="col-lg-4 col-md-6">
+  <h5>Subscribe to Newsletter</h5>
+  <form class="newsletter-form mt-3" id="newsletterForm">
+    <input type="email" class="form-control" id="newsletterEmail" placeholder="Enter your email" required>
+    <button type="submit" class="btn btn-accent mt-2">Subscribe</button>
+  </form>
+</div>
+
+<!-- Toast -->
+<div class="position-fixed bottom-0 end-0 p-3" style="z-index: 1080">
+  <div id="subscribeToast" class="toast align-items-center text-bg-success border-0" role="alert" aria-live="assertive" aria-atomic="true">
+    <div class="d-flex">
+      <div class="toast-body" id="subscribeMsg">Subscribed Successfully!</div>
+      <button type="button" class="btn-close btn-close-white me-2 m-auto" data-bs-dismiss="toast"></button>
+    </div>
+  </div>
+</div>
+
+    </div>
+    <hr class="footer-divider mt-4">
+    <div class="text-center pb-3 small">
+      © 2025 HomeStyler. All Rights Reserved.
+    </div>
+  </div>
+</footer>
+
+</body>
+<script src="../JavaScript/javascript.js"></script>
+<!-- Bootstrap JS -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+</html>
+
+
+
